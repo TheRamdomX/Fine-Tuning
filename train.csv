@@ -1,0 +1,201 @@
+Context,Response
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 1)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 2)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 2)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 3)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 3)
+¿Qué diferencia a una CNN (ejemplo 4) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 4)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 5)"
+¿Qué es un kernel en una CNN (ejemplo 6)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 6)
+¿Por qué las CNN (ejemplo 7) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 7)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 8)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 9)"
+¿Qué es el sobreajuste en CNN (ejemplo 10)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 10)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 11)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 12)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 12)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 13)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 13)
+¿Qué diferencia a una CNN (ejemplo 14) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 14)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 15)"
+¿Qué es un kernel en una CNN (ejemplo 16)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 16)
+¿Por qué las CNN (ejemplo 17) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 17)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 18)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 19)"
+¿Qué es el sobreajuste en CNN (ejemplo 20)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 20)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 21)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 22)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 22)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 23)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 23)
+¿Qué diferencia a una CNN (ejemplo 24) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 24)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 25)"
+¿Qué es un kernel en una CNN (ejemplo 26)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 26)
+¿Por qué las CNN (ejemplo 27) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 27)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 28)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 29)"
+¿Qué es el sobreajuste en CNN (ejemplo 30)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 30)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 31)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 32)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 32)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 33)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 33)
+¿Qué diferencia a una CNN (ejemplo 34) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 34)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 35)"
+¿Qué es un kernel en una CNN (ejemplo 36)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 36)
+¿Por qué las CNN (ejemplo 37) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 37)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 38)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 39)"
+¿Qué es el sobreajuste en CNN (ejemplo 40)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 40)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 41)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 42)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 42)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 43)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 43)
+¿Qué diferencia a una CNN (ejemplo 44) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 44)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 45)"
+¿Qué es un kernel en una CNN (ejemplo 46)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 46)
+¿Por qué las CNN (ejemplo 47) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 47)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 48)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 49)"
+¿Qué es el sobreajuste en CNN (ejemplo 50)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 50)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 51)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 52)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 52)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 53)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 53)
+¿Qué diferencia a una CNN (ejemplo 54) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 54)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 55)"
+¿Qué es un kernel en una CNN (ejemplo 56)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 56)
+¿Por qué las CNN (ejemplo 57) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 57)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 58)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 59)"
+¿Qué es el sobreajuste en CNN (ejemplo 60)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 60)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 61)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 62)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 62)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 63)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 63)
+¿Qué diferencia a una CNN (ejemplo 64) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 64)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 65)"
+¿Qué es un kernel en una CNN (ejemplo 66)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 66)
+¿Por qué las CNN (ejemplo 67) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 67)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 68)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 69)"
+¿Qué es el sobreajuste en CNN (ejemplo 70)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 70)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 71)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 72)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 72)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 73)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 73)
+¿Qué diferencia a una CNN (ejemplo 74) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 74)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 75)"
+¿Qué es un kernel en una CNN (ejemplo 76)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 76)
+¿Por qué las CNN (ejemplo 77) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 77)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 78)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 79)"
+¿Qué es el sobreajuste en CNN (ejemplo 80)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 80)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 81)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 82)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 82)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 83)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 83)
+¿Qué diferencia a una CNN (ejemplo 84) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 84)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 85)"
+¿Qué es un kernel en una CNN (ejemplo 86)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 86)
+¿Por qué las CNN (ejemplo 87) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 87)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 88)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 89)"
+¿Qué es el sobreajuste en CNN (ejemplo 90)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 90)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 91)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 92)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 92)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 93)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 93)
+¿Qué diferencia a una CNN (ejemplo 94) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 94)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 95)"
+¿Qué es un kernel en una CNN (ejemplo 96)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 96)
+¿Por qué las CNN (ejemplo 97) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 97)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 98)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 99)"
+¿Qué es el sobreajuste en CNN (ejemplo 100)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 100)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 101)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 102)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 102)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 103)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 103)
+¿Qué diferencia a una CNN (ejemplo 104) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 104)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 105)"
+¿Qué es un kernel en una CNN (ejemplo 106)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 106)
+¿Por qué las CNN (ejemplo 107) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 107)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 108)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 109)"
+¿Qué es el sobreajuste en CNN (ejemplo 110)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 110)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 111)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 112)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 112)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 113)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 113)
+¿Qué diferencia a una CNN (ejemplo 114) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 114)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 115)"
+¿Qué es un kernel en una CNN (ejemplo 116)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 116)
+¿Por qué las CNN (ejemplo 117) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 117)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 118)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 119)"
+¿Qué es el sobreajuste en CNN (ejemplo 120)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 120)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 121)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 122)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 122)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 123)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 123)
+¿Qué diferencia a una CNN (ejemplo 124) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 124)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 125)"
+¿Qué es un kernel en una CNN (ejemplo 126)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 126)
+¿Por qué las CNN (ejemplo 127) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 127)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 128)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 129)"
+¿Qué es el sobreajuste en CNN (ejemplo 130)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 130)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 131)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 132)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 132)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 133)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 133)
+¿Qué diferencia a una CNN (ejemplo 134) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 134)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 135)"
+¿Qué es un kernel en una CNN (ejemplo 136)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 136)
+¿Por qué las CNN (ejemplo 137) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 137)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 138)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 139)"
+¿Qué es el sobreajuste en CNN (ejemplo 140)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 140)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 141)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 142)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 142)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 143)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 143)
+¿Qué diferencia a una CNN (ejemplo 144) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 144)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 145)"
+¿Qué es un kernel en una CNN (ejemplo 146)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 146)
+¿Por qué las CNN (ejemplo 147) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 147)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 148)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 149)"
+¿Qué es el sobreajuste en CNN (ejemplo 150)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 150)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 151)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 152)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 152)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 153)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 153)
+¿Qué diferencia a una CNN (ejemplo 154) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 154)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 155)"
+¿Qué es un kernel en una CNN (ejemplo 156)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 156)
+¿Por qué las CNN (ejemplo 157) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 157)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 158)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 159)"
+¿Qué es el sobreajuste en CNN (ejemplo 160)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 160)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 161)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 162)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 162)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 163)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 163)
+¿Qué diferencia a una CNN (ejemplo 164) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 164)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 165)"
+¿Qué es un kernel en una CNN (ejemplo 166)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 166)
+¿Por qué las CNN (ejemplo 167) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 167)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 168)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 169)"
+¿Qué es el sobreajuste en CNN (ejemplo 170)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 170)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 171)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 172)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 172)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 173)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 173)
+¿Qué diferencia a una CNN (ejemplo 174) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 174)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 175)"
+¿Qué es un kernel en una CNN (ejemplo 176)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 176)
+¿Por qué las CNN (ejemplo 177) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 177)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 178)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 179)"
+¿Qué es el sobreajuste en CNN (ejemplo 180)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 180)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 181)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 182)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 182)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 183)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 183)
+¿Qué diferencia a una CNN (ejemplo 184) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 184)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 185)"
+¿Qué es un kernel en una CNN (ejemplo 186)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 186)
+¿Por qué las CNN (ejemplo 187) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 187)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 188)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 189)"
+¿Qué es el sobreajuste en CNN (ejemplo 190)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 190)
+¿Qué es una red neuronal convolucional?,"Es un modelo diseñado para procesar datos estructurados en forma de cuadrícula, como imágenes, usando convoluciones. (Explicación 191)"
+¿Para qué sirven las capas convolucionales en una CNN (ejemplo 192)?,"Permiten extraer características relevantes como bordes, texturas o formas. (Explicación 192)"
+¿Qué papel cumple la capa de pooling en una CNN (ejemplo 193)?,Reduce la dimensionalidad manteniendo la información más importante y aumentando la eficiencia. (Explicación 193)
+¿Qué diferencia a una CNN (ejemplo 194) de una red neuronal densa?,"Las CNN usan convoluciones y explotan la estructura espacial, mientras que las densas conectan todas las neuronas sin esa especialización. (Explicación 194)"
+¿Dónde se utilizan las redes neuronales convolucionales?,"Se aplican en visión por computadora, reconocimiento facial, clasificación de imágenes, detección de objetos y más. (Explicación 195)"
+¿Qué es un kernel en una CNN (ejemplo 196)?,Es un filtro que se desplaza sobre la entrada detectando características locales como bordes o texturas. (Explicación 196)
+¿Por qué las CNN (ejemplo 197) son eficientes en imágenes?,Porque reutilizan filtros en diferentes posiciones y reducen la cantidad de parámetros. (Explicación 197)
+¿Qué es una red ResNet?,Una arquitectura de CNN con conexiones residuales que facilita el entrenamiento de redes profundas. (Explicación 198)
+¿Qué es la función de activación ReLU?,"Introduce no linealidad, acelera el entrenamiento y evita el problema de gradientes pequeños. (Explicación 199)"
+¿Qué es el sobreajuste en CNN (ejemplo 200)s?,Cuando el modelo memoriza los datos de entrenamiento y no generaliza; se combate con técnicas como dropout y data augmentation. (Explicación 200)
